@@ -58,10 +58,10 @@ Welcome to my Python learning journey! This repository contains a collection of 
 
 ```bash
 # Clone the repository
-git clone https://github.com/BadhonPain/Python-Projects.git
+git clone https://github.com/BadhonPain/Byte_of_Python.git
 
 # Navigate to the project directory
-cd Python-Projects
+cd Python-Byte_of_Python
 
 # Install dependencies
 pip install -r requirements.txt
