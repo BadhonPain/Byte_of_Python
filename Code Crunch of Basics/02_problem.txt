@@ -1,0 +1,1 @@
+Use REPL and write the multiplication table of 5 using it
