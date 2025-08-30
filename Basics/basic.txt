@@ -1,0 +1,13 @@
+In Python, a module is a file that contains reusable code such as 
+functions, classes, or variables. Modules help keep programs organized 
+and allow code to be reused across different projects. To manage and 
+install external Python libraries, we use pip (Python Package Installer). 
+
+Pip makes it easy to download and use third-party packages from the Python 
+Package Index (PyPI). For example: pip install pyjokes. On the other hand, 
+the REPL (Read–Eval–Print Loop) is an interactive Python shell where you 
+can type Python commands and immediately see the results. It reads your 
+input, evaluates it, prints the output, and then loops again. 
+
+REPL is especially useful for learning, experimenting, and debugging 
+since you can test code snippets quickly without writing a full program.
