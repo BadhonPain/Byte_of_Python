@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Byte_of_Python/Testing/media/videos/cosine_difference/1080p60/partial_movie_files/TestCircle/3529212410_359695016_223132457.mp4'
+file 'file:D:/Byte_of_Python/Testing/media/videos/cosine_difference/1080p60/partial_movie_files/TestCircle/3040924799_3522295731_3425753932.mp4'
+file 'file:D:/Byte_of_Python/Testing/media/videos/cosine_difference/1080p60/partial_movie_files/TestCircle/3040924799_3169838662_786293539.mp4'
+file 'file:D:/Byte_of_Python/Testing/media/videos/cosine_difference/1080p60/partial_movie_files/TestCircle/3040924799_2408024828_1922169524.mp4'
