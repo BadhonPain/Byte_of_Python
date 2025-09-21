@@ -1,0 +1,15 @@
+There are basically 5 types of data types in python.
+1. integers
+2. floating point numbers
+3. string
+4. boolean 
+5. none 
+
+There are basically 7 types of operators in python.
+1. Arithmatic operator -> (+,-,*,/,%)
+2. Assignment operator -> (=, +=, -=)
+3. Relational/Comparison operator -> (==, >, >=, <, <=, != )
+4. Logical operator -> (and, or, not)
+5. Bitwise operator -> (&, |, ^, ~, <<, >>)
+6. Identity operator -> (is, is not)
+7. Membership operator -> (in, not in)
